@@ -16,6 +16,9 @@ classes: team-page
 
 (papers of students)
 
+- Graphs of twin-width at most 2 have bounded mim-width  
+ ([Édouard Bonnet](https://perso.ens-lyon.fr/edouard.bonnet/) and **Yeonsu Chang**)  
+ [arXiv:2611.39623](https://arxiv.org/abs/2611.39623) submitted
 - An Erdős-Pósa theorem for induced packings of even cycles  
  ([Jungho Ahn](https://www.junghoahn.com/), [Lars Jaffke](https://lars-jaffke.github.io/), **O-joung Kwon**, [Paloma T. de Lima](http://itu.dk/~palt/), and **Hyemi Park**)  
  [arXiv:2610.22967](https://arxiv.org/abs/2610.22967) submitted
