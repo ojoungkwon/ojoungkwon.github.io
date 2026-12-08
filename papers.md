@@ -19,7 +19,7 @@ classes: publication-page
 ## Journal papers
 
 53\. Unavoidable pivot-minors in graphs of large rank-depth (with [Jungho Ahn](https://www.junghoahn.com), [Kevin Hendrey](https://sites.google.com/view/kevinhendrey), and [Sang-il Oum](https://dimag.ibs.re.kr/home/sangil/))  
- SIAM Journal on Discrete Mathematics accepted, [arXiv:2507.12697](https://arxiv.org/abs/2507.12697)
+ [SIAM Journal on Discrete Mathematics 40(4) (Dec, 2026), pp. 2043-2060](https://doi.org/10.1137/25M1783084), [arXiv:2507.12697](https://arxiv.org/abs/2507.12697)
 
 52\. Group vertex-arboricity of group-labelled graphs (with [Xiaopan Lian](https://www.researchgate.net/scientific-contributions/Xiaopan-Lian-2178563391))  
  [Discrete Mathematics 349(12) (Dec 2026), 115344](http://doi.org/10.1016/j.disc.2026.115344), [arXiv:2305.01472](https://arxiv.org/abs/2305.01472)
