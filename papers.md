@@ -44,19 +44,19 @@ classes: publication-page
  [Combinatorica 46:9 (Mar 4, 2026)](https://doi.org/10.1007/s00493-026-00203-4), [arXiv:2411.05372](http://arxiv.org/abs/2411.05372)
 
 45\. A new width parameter of graphs based on edge cuts: \\alpha-edge-crossing width (with [Yeonsu Chang](https://yeonsuchang.com) and [Myounghwan Lee](https://myounghwanl.github.io/index.html))  
- [Discrete Applied Mathematics 380 (Feb 15, 2026) pp. 492-510](https://doi.org/10.1016/j.dam.2025.10.056), WG 2023 [arXiv:2302.04624](http://arxiv.org/abs/2302.04624)
+ [Discrete Applied Mathematics 380 (Feb 15, 2026) pp. 492-510](https://doi.org/10.1016/j.dam.2025.10.056), [WG 2023](https://doi.org/10.1007/978-3-031-43380-1_13) [arXiv:2302.04624](http://arxiv.org/abs/2302.04624)
 
 44\. A unified Erdős-Pósa theorem for cycles in graphs labelled by multiple abelian groups (with [J. Pascal Gollin](https://dimag.ibs.re.kr/home/gollin/), [Kevin Hendrey](https://sites.google.com/view/kevinhendrey), [Sang-il Oum](https://dimag.ibs.re.kr/home/sangil/), and [Youngho Yoo](https://sites.google.com/view/younghoyoo/))  
  [Mathematische Annalen 393 (Sep 26, 2025) pp 2507-2559](https://doi.org/10.1007/s00208-025-03293-5), [arXiv:2209.09488](https://arxiv.org/abs/2209.09488)
 
 43\. A half-integral Erdős-Pósa theorem for directed odd cycles (with [Ken-ichi Kawarabayashi](http://research.nii.ac.jp/~k_keniti/), [Stephan Kreutzer](http://logic.las.tu-berlin.de/Members/Kreutzer/), and [Qiqin Xie](http://www.scms.fudan.edu.cn/Data/View/1319.html))  
- [Journal of Combinatorial Theory Ser. B 172 (May, 2025) pp.115-145](https://doi.org/10.1016/j.jctb.2024.12.008), SODA 2023, [arXiv:2007.12257](https://arxiv.org/abs/2007.12257)
+ [Journal of Combinatorial Theory Ser. B 172 (May, 2025) pp.115-145](https://doi.org/10.1016/j.jctb.2024.12.008), [SODA 2023](https://doi.org/10.1137/1.9781611977554.ch118), [arXiv:2007.12257](https://arxiv.org/abs/2007.12257)
 
 42\. A characterization of graphs of radius-r flip-width at most 2 (with [Yeonsu Chang](https://yeonsuchang.com), Sejin Ko, and [Myounghwan Lee](https://myounghwanl.github.io/index.html))  
  [Discrete Mathematics 348(4) (Apr, 2025), 114366](https://doi.org/10.1016/j.disc.2024.114366) [arXiv:2306.15206](https://arxiv.org/abs/2306.15206)
 
 41\. Classes of intersection digraphs with good algorithmic properties (with [Lars Jaffke](https://lars-jaffke.github.io) and [Jan Arne Telle](http://www.ii.uib.no/~telle/))  
- [Journal of Graph Theory 106(1) (May, 2024) pp. 110-148](https://doi.org/10.1002/jgt.23065), STACS 2022, [arXiv:2015.01413](https://arxiv.org/pdf/2105.01413.pdf)
+ [Journal of Graph Theory 106(1) (May, 2024) pp. 110-148](https://doi.org/10.1002/jgt.23065), [STACS 2022](https://doi.org/10.4230/LIPIcs.STACS.2022.38), [arXiv:2015.01413](https://arxiv.org/pdf/2105.01413.pdf)
 
 40\. On the Erdős-Pósa property of long holes in C4-free graphs (with [Tony Huynh](https://sites.google.com/site/matroidintersection/home))  
  [SIAM Journal on Discrete Mathematics 38(1) (Mar, 2024) pp. 19-42](https://doi.org/10.1137/21M1435239), [arXiv:2105.11799](http://arxiv.org/abs/2105.11799)
@@ -65,22 +65,22 @@ classes: publication-page
  [Journal of the London Mathematical Society 109(1) (Jan, 2024):e12858](https://doi.org/10.1112/jlms.12858), [arXiv:2102.01986](https://arxiv.org/abs/2102.01986)
 
 38\. A polynomial kernel for 3-leaf power deletion (with [Jungho Ahn](https://www.junghoahn.com), [Eduard Eiben](https://www.ac.tuwien.ac.at/people/eiben/), and [Sang-il Oum](https://dimag.ibs.re.kr/home/sangil/))  
- [Algorithmica 85(10) (May 9th, 2023) pp. 3058–3087](https://doi.org/10.1007/s00453-023-01129-9), MFCS 2020, [arXiv:1911:04249](http://arxiv.org/abs/1911.04249)
+ [Algorithmica 85(10) (May 9th, 2023) pp. 3058–3087](https://doi.org/10.1007/s00453-023-01129-9), [MFCS 2020](https://doi.org/10.4230/LIPIcs.MFCS.2020.5), [arXiv:1911:04249](http://arxiv.org/abs/1911.04249)
 
 37\. Obstructions for matroids of path-width at most k and graphs of linear rank-width at most k (with [Mamadou Kanté](https://perso.isima.fr/~makante/), [Eun Jung Kim](http://www.lamsade.dauphine.fr/~kim/), and [Sang-il Oum](https://dimag.ibs.re.kr/home/sangil/))  
- [Journal of Combinatorial Theory Ser. B 160 (May, 2023) pp.15-35](https://doi.org/10.1016/j.jctb.2022.12.004), STACS 2022, [arXiv:2109.12291](https://arxiv.org/abs/2109.12291)
+ [Journal of Combinatorial Theory Ser. B 160 (May, 2023) pp.15-35](https://doi.org/10.1016/j.jctb.2022.12.004), [STACS 2022](https://doi.org/10.4230/LIPIcs.STACS.2022.40), [arXiv:2109.12291](https://arxiv.org/abs/2109.12291)
 
 36\. The grid theorem for vertex-minors (with [Jim Geelen](http://www.math.uwaterloo.ca/~jfgeelen/), [Rose McCarty](https://mccarty.math.gatech.edu) and [Paul Wollan](http://wwwusers.di.uniroma1.it/~wollan/))  
  [Journal of Combinatorial Theory Ser. B 158(1) (Jan, 2023) pp.93-116](https://doi.org/10.1016/j.jctb.2020.08.004), [arXiv:1909.08113](https://arxiv.org/abs/1909.08113)
 
 35\. Well-partitioned chordal graphs (with [Jungho Ahn](https://www.junghoahn.com), [Lars Jaffke](https://lars-jaffke.github.io), and [Paloma T. Lima](http://itu.dk/~palt/))  
- [Discrete Mathematics 345(10) (Oct, 2022) 112985](https://doi.org/10.1016/j.disc.2022.112985), WG 2020 and CIAC 2021, [arXiv:2002.10859](https://arxiv.org/abs/2002.10859)
+ [Discrete Mathematics 345(10) (Oct, 2022) 112985](https://doi.org/10.1016/j.disc.2022.112985), [WG 2020](https://doi.org/10.1007/978-3-030-60440-0_12) and [CIAC 2021](https://doi.org/10.1007/978-3-030-75242-2_2), [arXiv:2002.10859](https://arxiv.org/abs/2002.10859)
 
 34\. Rainbow independent sets on dense graph classes (with [Jinha Kim](https://sites.google.com/view/jinhakim/home) and [Minki Kim](https://sites.google.com/view/minkikim/home))  
  [Discrete Applied Mathematics 312 (May 15th, 2022) pp.45-51](https://doi.org/10.1016/j.dam.2021.04.007), [arXiv:2001.10566](http://arxiv.org/abs/2001.10566)
 
 33\. Tree pivot-minors and linear rank-width (with [Konrad Dabrowski](http://community.dur.ac.uk/konrad.dabrowski/), [Francois Dross](http://www.lirmm.fr/~dross/), [Jisu Jeong](http://mathsci.kaist.ac.kr/~jisujeong/), [Mamadou Kanté](https://perso.isima.fr/~makante/), [Sang-il Oum](https://dimag.ibs.re.kr/home/sangil/), and [Daniel Paulusma](http://community.dur.ac.uk/daniel.paulusma/))  
- [SIAM Journal on Discrete Mathematics 35(4) (Dec 9th, 2021) pp.2922-2945](https://doi.org/10.1137/21M1402339), EUROCOMB 2019, [arXiv:2008.00561](http://arxiv.org/abs/2008.00561)
+ [SIAM Journal on Discrete Mathematics 35(4) (Dec 9th, 2021) pp.2922-2945](https://doi.org/10.1137/21M1402339), [EUROCOMB 2019](https://www.iam.fmph.uniba.sk/amuc/ojs/index.php/amuc/article/view/1298), [arXiv:2008.00561](http://arxiv.org/abs/2008.00561)
 
 32\. A system of disjoint representatives of line segments with given k directions (with [Jinha Kim](https://sites.google.com/view/jinhakim/home) and [Minki Kim](https://sites.google.com/view/minkikim/home))  
  [Discrete Mathematics 344(12) (Dec 2021), 112621](https://doi.org/10.1016/j.disc.2021.112621), [arXiv:2101.02887](https://arxiv.org/abs/2101.02887)
@@ -185,38 +185,38 @@ classes: publication-page
 ## Refereed conference papers without journal version
 
 11\. An FPT algorithm for cycle rank on semi-complete digraphs (with [Seokbeom Kim](https://dimag.ibs.re.kr/home/seokbeom/) and [Myounghwan Lee](https://myounghwanl.github.io/index.html))  
- ISAAC 2026 [arXiv:2606.29336](https://arxiv.org/abs/2606.29336)
+ [ISAAC 2026](https://doi.org/10.4230/LIPIcs.ISAAC.2026.46) [arXiv:2606.29336](https://arxiv.org/abs/2606.29336)
 
 10\. Moderately beyond clique-width: reduced component max-leaf and related parameter  
  (with [Édouard Bonnet](https://perso.ens-lyon.fr/edouard.bonnet/), [Yeonsu Chang](https://yeonsuchang.com), [Julien Duron](https://www.mimuw.edu.pl/en/employees/482245/), and [Colin Geniet](https://colingeniet.com/))  
- ESA 2026 [arXiv:2604.19138](https://arxiv.org/abs/2604.19138)
+ [ESA 2026](https://doi.org/10.4230/LIPIcs.ESA.2026.50) [arXiv:2604.19138](https://arxiv.org/abs/2604.19138)
 
 9\. The Erdős-Pósa property for circle graphs as vertex-minors (with [Rutger Campbell](https://dimag.ibs.re.kr/home/campbell/), [J. Pascal Gollin](https://dimag.ibs.re.kr/home/gollin/), [Meike Hatzel](https://meikehatzel.com), [Rose McCarty](https://mccarty.math.gatech.edu), [Sang-il Oum](https://dimag.ibs.re.kr/home/sangil/), and [Sebastian Wiederrecht](https://www.wiederrecht.com))  
- SODA 2026 [arxiv:2506.03973](https://arxiv.org/abs/2506.03973)
+ [SODA 2026](https://doi.org/10.1137/1.9781611978971.178) [arxiv:2506.03973](https://arxiv.org/abs/2506.03973)
 
 8\. A coarse Erdős-Pósa theorem (with [Jungho Ahn](https://www.junghoahn.com), [J. Pascal Gollin](https://dimag.ibs.re.kr/home/gollin/), and [Tony Huynh](https://sites.google.com/site/matroidintersection/home))  
- [SODA 2025](https://epubs.siam.org/doi/10.1137/1.9781611978322.109) [arXiv:2407.05883](http://arxiv.org/abs/2407.05883)
+ [SODA 2025](https://doi.org/10.1137/1.9781611978322.109) [arXiv:2407.05883](http://arxiv.org/abs/2407.05883)
 
 7\. A unifying framework for characterizing and computing width measures (with [Eduard Eiben](https://pure.royalholloway.ac.uk/portal/en/persons/eduard-eiben(9ee8fd8f-cbc6-4365-bda4-79850f62e36d).html), [Robert Ganian](https://www.ac.tuwien.ac.at/people/rganian/), [Thekla Hamm](https://www.ac.tuwien.ac.at/people/thamm/), [Lars Jaffke](https://lars-jaffke.github.io))  
- ITCS 2022 [arXiv:2109.14610](https://arxiv.org/abs/2109.14610)
+ [ITCS 2022](https://doi.org/10.4230/LIPIcs.ITCS.2022.63) [arXiv:2109.14610](https://arxiv.org/abs/2109.14610)
 
 6\. Directed tangle-tree decomposition and its applications (with [Archontia Giannopoulou](http://users.uoa.gr/~arcgian/), [Ken-ichi Kawarabayashi](http://research.nii.ac.jp/~k_keniti/), and [Stephan Kreutzer](http://logic.las.tu-berlin.de/Members/Kreutzer/))  
- SODA 2022 [arXiv:2009.13184](https://arxiv.org/abs/2009.13184)
+ [SODA 2022](https://doi.org/10.1137/1.9781611977073.19) [arXiv:2009.13184](https://arxiv.org/abs/2009.13184)
 
 5\. Close relatives of Feedback Vertex Set without single-exponential algorithms parameterized by treewidth (with [Benjamin Bergougnoux](https://folk.uib.no/bbe089/), [Édouard Bonnet](https://perso.ens-lyon.fr/edouard.bonnet/), and [Nick Brettell](http://info.ilab.sztaki.hu/~nbrettell/))  
- IPEC 2020 [arXiv:2007.14179](https://arxiv.org/abs/2007.14179)
+ [IPEC 2020](https://doi.org/10.4230/LIPIcs.IPEC.2020.3) [arXiv:2007.14179](https://arxiv.org/abs/2007.14179)
 
 4\. The Directed Flat Wall Theorem (with [Archontia Giannopoulou](http://users.uoa.gr/~arcgian/), [Ken-ichi Kawarabayashi](http://research.nii.ac.jp/~k_keniti/), and [Stephan Kreutzer](http://logic.las.tu-berlin.de/Members/Kreutzer/))  
- SODA 2020
+ [SODA 2020](https://doi.org/10.1137/1.9781611975994.15)
 
 3\. Lean tree-cut decompositions: obstructions and algorithms (with [Archontia Giannopoulou](http://users.uoa.gr/~arcgian/), [Jean-Florent Raymond](http://www.user.tu-berlin.de/jraymond/), and [Dimitrios M. Thilikos](http://www.thilikos.info/))  
- [STACS 2019](http://drops.dagstuhl.de/opus/volltexte/2019/10271/pdf/LIPIcs-STACS-2019-32.pdf) ([arXiv:1808.00863](https://arxiv.org/abs/1808.00863))
+ [STACS 2019](https://doi.org/10.4230/LIPIcs.STACS.2019.32) ([arXiv:1808.00863](https://arxiv.org/abs/1808.00863))
 
 2\. Neighborhood complexity and kernelization for nowhere dense classes of graphs (with [Kord Eickmeyer](http://www.mathematik.tu-darmstadt.de/~eickmeyer/), [Archontia Giannopoulou](http://users.uoa.gr/~arcgian/), [Stephan Kreutzer](http://logic.las.tu-berlin.de/Members/Kreutzer/), [Michal Pilipczuk](https://www.mimuw.edu.pl/~mp248287/), [Roman Rabinovich](http://logic.las.tu-berlin.de/Members/Rabinovich/), and [Sebastian Siebertz](https://www.mimuw.edu.pl/~siebertz/))  
- [ICALP 2017](http://drops.dagstuhl.de/opus/volltexte/2017/7428) (full version : [arXiv:1612.08197](https://arxiv.org/abs/1612.08197))
+ [ICALP 2017](https://doi.org/10.4230/LIPIcs.ICALP.2017.63) (full version : [arXiv:1612.08197](https://arxiv.org/abs/1612.08197))
 
 1\. Parameterized vertex deletion problems for hereditary graph classes with a block property (with [Édouard Bonnet](https://perso.ens-lyon.fr/edouard.bonnet/), [Nick Brettell](http://info.ilab.sztaki.hu/~nbrettell/), and [Dániel Marx](http://www.cs.bme.hu/~dmarx/))  
- [WG 2016](http://link.springer.com/chapter/10.1007/978-3-662-53536-3_20) (full version : [arXiv:1603.05945](http://arxiv.org/abs/1603.05945))
+ [WG 2016](https://doi.org/10.1007/978-3-662-53536-3_20) (full version : [arXiv:1603.05945](http://arxiv.org/abs/1603.05945))
 
 ## Submitted
 
