@@ -16,6 +16,9 @@ classes: team-page
 
 (papers of students)
 
+- Digraphs of bounded DAG-width and arbitrarily large Kelly-width  
+ (**Myounghwan Lee** and **Hyemi Park**)  
+ Preprint · [arXiv:2612.21226](https://arxiv.org/abs/2612.21226)
 - Graphs of twin-width at most 2 have bounded mim-width  
  ([Édouard Bonnet](https://perso.ens-lyon.fr/edouard.bonnet/) and **Yeonsu Chang**)  
  [arXiv:2611.39623](https://arxiv.org/abs/2611.39623) submitted
