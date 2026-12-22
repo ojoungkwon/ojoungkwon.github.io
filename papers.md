@@ -245,6 +245,9 @@ Master Thesis Connecting rank-width and tree-width via pivot-minors [[File]](htt
 
 ## Manuscript
 
+Clique-width recognition is NP-complete for every fixed k ≥ 7<br>
+Pdf and Lean formalization : [https://github.com/ojoungkwon/cw-hardness](https://github.com/ojoungkwon/cw-hardness)
+
 A new family of hypohamiltonian graphs generalizing Lindgren’s construction (with Taesung Kim) [file](http://ojkwon.com/wp-content/uploads/2021/09/2021_longestpath.pdf)
 
 Erdos-Posa property of minor-models with prescribed vertex sets (with [Dániel Marx](http://www.cs.bme.hu/~dmarx/)) [arXiv:1904.00879](https://arxiv.org/abs/1904.00879) manuscript
