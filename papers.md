@@ -21,6 +21,10 @@ classes: publication-page
 6\. An FPT 2-approximation algorithm for clique-width<br>
  [arXiv:2612.33245](https://arxiv.org/abs/2612.33245) submitted, [Lean formalization](https://github.com/ojoungkwon/cw-2approximation)
 
+Clique-width recognition is NP-complete for every fixed k ≥ 7<br>
+Pdf and [Lean formalization](https://github.com/ojoungkwon/cw-hardness)
+{: .paper-related}
+
 5\. Combinatorial optimization with bounded subdeterminants  
  (with [Samuel Fiorini](https://samuel.fiorini.web.ulb.be/), [J. Pascal Gollin](https://pascal-gollin.github.io/), [Tony Huynh](https://sites.google.com/site/matroidintersection/home), [Simon Keil](https://simon-keil.de/), [Sang-il Oum](https://sangil.dimag.kr/), [Roohani Sharma](https://sites.google.com/view/roohanisharma/home), and [Stefan Weltge](https://weltge.de/))  
  [arXiv:2611.13065](https://arxiv.org/abs/2611.13065) submitted
@@ -247,9 +251,6 @@ Ph.D. Thesis On the structural and algorithmic properties of linear rank-width [
 Master Thesis Connecting rank-width and tree-width via pivot-minors [[File]](http://mathsci.kaist.ac.kr/~ojkwon/thesisojkwon2012.pdf)
 
 ## Manuscript
-
-Clique-width recognition is NP-complete for every fixed k ≥ 7<br>
-Pdf and Lean formalization : [https://github.com/ojoungkwon/cw-hardness](https://github.com/ojoungkwon/cw-hardness)
 
 A new family of hypohamiltonian graphs generalizing Lindgren’s construction (with Taesung Kim) [file](http://ojkwon.com/wp-content/uploads/2021/09/2021_longestpath.pdf)
 
