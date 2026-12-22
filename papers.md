@@ -16,6 +16,29 @@ classes: publication-page
 - Erdős-Pósa property of chordless cycles and its applications (with [Eun Jung Kim)](http://www.lamsade.dauphine.fr/~kim/)  
  [Journal of Combinatorial Theory Ser. B. 145 (Nov, 2020), pp 65-112](https://doi.org/10.1016/j.jctb.2020.05.002), [arXiv:1711:00667](https://arxiv.org/abs/1711.00667)
 
+## Submitted
+
+6\. An FPT 2-approximation algorithm for clique-width<br>
+ [arXiv:2612.33245](https://arxiv.org/abs/2612.33245) submitted, [Lean formalization](https://github.com/ojoungkwon/cw-2approximation)
+
+5\. Combinatorial optimization with bounded subdeterminants  
+ (with [Samuel Fiorini](https://samuel.fiorini.web.ulb.be/), [J. Pascal Gollin](https://pascal-gollin.github.io/), [Tony Huynh](https://sites.google.com/site/matroidintersection/home), [Simon Keil](https://simon-keil.de/), [Sang-il Oum](https://sangil.dimag.kr/), [Roohani Sharma](https://sites.google.com/view/roohanisharma/home), and [Stefan Weltge](https://weltge.de/))  
+ [arXiv:2611.13065](https://arxiv.org/abs/2611.13065) submitted
+
+4\. An Erdős-Pósa theorem for induced packings of even cycles  
+ (with [Jungho Ahn](https://www.junghoahn.com), [Lars Jaffke](https://lars-jaffke.github.io), [Paloma T. de Lima](http://itu.dk/~palt/), and Hyemi Park)  
+ [arXiv:2610.22967](https://arxiv.org/abs/2610.22967)
+
+3\. Erdős-Pósa property for induced packings of long S-cycles (with [Jungho Ahn](https://www.junghoahn.com))  
+ [arXiv:2608.22349](http://arxiv.org/abs/2608.22349) submitted
+
+2\. Unavoidable butterfly minors in digraphs of large cycle rank (with [Meike Hatzel](https://meikehatzel.com), [Myounghwan Lee](https://myounghwanl.github.io/index.html), and [Sebastian Wiederrecht](https://www.wiederrecht.com))  
+ [arXiv:2507.11814](https://arxiv.org/abs/2507.11814) submitted
+
+1\. Treewidth versus clique number. IV. Tree-independence number of graphs excluding an induced star  
+ (with [Clément Dallard](https://clementdallard.github.io), [Matjaž Krnc](https://mkrnc.github.io), [Martin Milanič](https://osebje.famnit.upr.si/~martin.milanic/), [Andrea Munaro](https://andreamunaro.github.io), Kenny Štorgel, and [Sebastian Wiederrecht](https://www.wiederrecht.com))  
+ [arXiv:2402.11222](https://arxiv.org/abs/2402.11222) submitted
+
 ## Journal papers
 
 53\. Unavoidable pivot-minors in graphs of large rank-depth (with [Jungho Ahn](https://www.junghoahn.com), [Kevin Hendrey](https://sites.google.com/view/kevinhendrey), and [Sang-il Oum](https://dimag.ibs.re.kr/home/sangil/))  
@@ -217,26 +240,6 @@ classes: publication-page
 
 1\. Parameterized vertex deletion problems for hereditary graph classes with a block property (with [Édouard Bonnet](https://perso.ens-lyon.fr/edouard.bonnet/), [Nick Brettell](http://info.ilab.sztaki.hu/~nbrettell/), and [Dániel Marx](http://www.cs.bme.hu/~dmarx/))  
  [WG 2016](https://doi.org/10.1007/978-3-662-53536-3_20) (full version : [arXiv:1603.05945](http://arxiv.org/abs/1603.05945))
-
-## Submitted
-
-5\. Combinatorial optimization with bounded subdeterminants  
- (with [Samuel Fiorini](https://samuel.fiorini.web.ulb.be/), [J. Pascal Gollin](https://pascal-gollin.github.io/), [Tony Huynh](https://sites.google.com/site/matroidintersection/home), [Simon Keil](https://simon-keil.de/), [Sang-il Oum](https://sangil.dimag.kr/), [Roohani Sharma](https://sites.google.com/view/roohanisharma/home), and [Stefan Weltge](https://weltge.de/))  
- [arXiv:2611.13065](https://arxiv.org/abs/2611.13065) submitted
-
-4\. An Erdős-Pósa theorem for induced packings of even cycles  
- (with [Jungho Ahn](https://www.junghoahn.com), [Lars Jaffke](https://lars-jaffke.github.io), [Paloma T. de Lima](http://itu.dk/~palt/), and Hyemi Park)  
- [arXiv:2610.22967](https://arxiv.org/abs/2610.22967)
-
-3\. Erdős-Pósa property for induced packings of long S-cycles (with [Jungho Ahn](https://www.junghoahn.com))  
- [arXiv:2608.22349](http://arxiv.org/abs/2608.22349) submitted
-
-2\. Unavoidable butterfly minors in digraphs of large cycle rank (with [Meike Hatzel](https://meikehatzel.com), [Myounghwan Lee](https://myounghwanl.github.io/index.html), and [Sebastian Wiederrecht](https://www.wiederrecht.com))  
- [arXiv:2507.11814](https://arxiv.org/abs/2507.11814) submitted
-
-1\. Treewidth versus clique number. IV. Tree-independence number of graphs excluding an induced star  
- (with [Clément Dallard](https://clementdallard.github.io), [Matjaž Krnc](https://mkrnc.github.io), [Martin Milanič](https://osebje.famnit.upr.si/~martin.milanic/), [Andrea Munaro](https://andreamunaro.github.io), Kenny Štorgel, and [Sebastian Wiederrecht](https://www.wiederrecht.com))  
- [arXiv:2402.11222](https://arxiv.org/abs/2402.11222) submitted
 
 ## Thesis
 
