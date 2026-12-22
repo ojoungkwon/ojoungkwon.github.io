@@ -22,7 +22,7 @@ classes: publication-page
  [arXiv:2612.33245](https://arxiv.org/abs/2612.33245) submitted, [Lean formalization](https://github.com/ojoungkwon/cw-2approximation)
 
 Clique-width recognition is NP-complete for every fixed k ≥ 7<br>
-Pdf and [Lean formalization](https://github.com/ojoungkwon/cw-hardness)
+[Pdf and Lean formalization](https://github.com/ojoungkwon/cw-hardness)
 {: .paper-related}
 
 5\. Combinatorial optimization with bounded subdeterminants  
