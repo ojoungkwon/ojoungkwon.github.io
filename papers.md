@@ -18,20 +18,16 @@ classes: publication-page
 
 ## Submitted
 
-6\. An FPT 2-approximation algorithm for clique-width<br>
+5\. An FPT 2-approximation algorithm for clique-width<br>
  [arXiv:2612.33245](https://arxiv.org/abs/2612.33245) submitted, [Lean formalization](https://github.com/ojoungkwon/cw-2approximation)
 
 Clique-width recognition is NP-complete for every fixed k ≥ 7<br>
 [Pdf and Lean formalization](https://github.com/ojoungkwon/cw-hardness)
 {: .paper-related}
 
-5\. Combinatorial optimization with bounded subdeterminants  
+4\. Combinatorial optimization with bounded subdeterminants  
  (with [Samuel Fiorini](https://samuel.fiorini.web.ulb.be/), [J. Pascal Gollin](https://pascal-gollin.github.io/), [Tony Huynh](https://sites.google.com/site/matroidintersection/home), [Simon Keil](https://simon-keil.de/), [Sang-il Oum](https://sangil.dimag.kr/), [Roohani Sharma](https://sites.google.com/view/roohanisharma/home), and [Stefan Weltge](https://weltge.de/))  
  [arXiv:2611.13065](https://arxiv.org/abs/2611.13065) submitted
-
-4\. An Erdős-Pósa theorem for induced packings of even cycles  
- (with [Jungho Ahn](https://www.junghoahn.com), [Lars Jaffke](https://lars-jaffke.github.io), [Paloma T. de Lima](http://itu.dk/~palt/), and Hyemi Park)  
- [arXiv:2610.22967](https://arxiv.org/abs/2610.22967)
 
 3\. Erdős-Pósa property for induced packings of long S-cycles (with [Jungho Ahn](https://www.junghoahn.com))  
  [arXiv:2608.22349](http://arxiv.org/abs/2608.22349) submitted
@@ -210,6 +206,10 @@ Clique-width recognition is NP-complete for every fixed k ≥ 7<br>
 </details>
 
 ## Refereed conference papers without journal version
+
+12\. An Erdős-Pósa theorem for induced packings of even cycles  
+ (with [Jungho Ahn](https://www.junghoahn.com), [Lars Jaffke](https://lars-jaffke.github.io), [Paloma T. de Lima](http://itu.dk/~palt/), and Hyemi Park)  
+ STACS 2027, [arXiv:2610.22967](https://arxiv.org/abs/2610.22967)
 
 11\. An FPT algorithm for cycle rank on semi-complete digraphs (with [Seokbeom Kim](https://dimag.ibs.re.kr/home/seokbeom/) and [Myounghwan Lee](https://myounghwanl.github.io/index.html))  
  [ISAAC 2026](https://doi.org/10.4230/LIPIcs.ISAAC.2026.46) [arXiv:2606.29336](https://arxiv.org/abs/2606.29336)
